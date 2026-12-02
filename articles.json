@@ -710,5 +710,46 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most Fake Reviews Fail the Same Five Checks",
+    "slug": "spot-fake-reviews-before-you-buy",
+    "meta_description": "Learn to spot fake reviews before you buy with a checklist covering timing, language, reviewer history, and the sources I trust instead.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Jamie Cole",
+    "image": "https://images.pexels.com/photos/5902272/pexels-photo-5902272.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubsonline.informs.org",
+      "aboutamazon.com",
+      "ftc.gov",
+      "rtings.com",
+      "consumerreports.org",
+      "nytimes.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Google's 2023 Reviews Update Quietly Punished Lazy Buying Guides",
+    "slug": "google-2023-reviews-update-buying-guides",
+    "meta_description": "Google's April 2023 reviews update and the FTC's fake review proposal changed how buying guides get judged. Here's what held up and what didn't.",
+    "date": "March 07, 2023",
+    "date_iso": "2023-03-07",
+    "author": "Jamie Cole",
+    "image": "https://images.pexels.com/photos/7440141/pexels-photo-7440141.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "developers.google.com",
+      "ftc.gov",
+      "fakespot.com",
+      "blog.mozilla.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
