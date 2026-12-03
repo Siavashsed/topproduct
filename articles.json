@@ -751,5 +751,30 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Seven Gadgets I'd Buy Again This December, Ranked Without Mercy",
+    "slug": "top-7-products-december-2026",
+    "meta_description": "My ranked top 7 trending products for December 2026, with honest downsides, who each one suits, and a plain link to every product page.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Patrick O'Connor",
+    "image": "https://images.pexels.com/photos/30173368/pexels-photo-30173368.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ftc.gov",
+      "itu.int",
+      "frame.work",
+      "store.steampowered.com",
+      "apple.com",
+      "us.kobobooks.com",
+      "ninjakitchen.com",
+      "anker.com",
+      "ouraring.com"
+    ],
+    "posted_iso": "2026-12-03",
+    "category": "Top Finds",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
