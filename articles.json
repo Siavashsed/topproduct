@@ -776,5 +776,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Warranty and Return Policies Compared: Who Actually Pays Up",
+    "slug": "warranty-return-policies-compared-brands",
+    "meta_description": "Warranty and return policies compared across Patagonia, Costco, Apple, Darn Tough and more. Here's who honors the promise and who hides behind fine print.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Gemma Lewis",
+    "image": "https://images.pexels.com/photos/6818146/pexels-photo-6818146.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "patagonia.com",
+      "darntough.com",
+      "costco.com",
+      "zappos.com",
+      "apple.com",
+      "anker.com"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
