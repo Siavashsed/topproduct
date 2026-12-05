@@ -797,5 +797,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Amazon Basics Wins on Boring Gear and Loses Anywhere Heat Is Involved",
+    "slug": "amazon-basics-vs-name-brands",
+    "meta_description": "Amazon Basics beats name brands on batteries, cables and desk gear, but loses on anything that charges or heats. Here's where I'd spend and where I'd save.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Lucy Chen",
+    "image": "https://images.pexels.com/photos/24245332/pexels-photo-24245332.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "amazon.com",
+      "anker.com",
+      "cpsc.gov",
+      "reuters.com",
+      "themarkup.org"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
