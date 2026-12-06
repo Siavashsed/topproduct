@@ -817,5 +817,28 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most Black Friday Deals Were Hype, Except These Four",
+    "slug": "black-friday-aftermath-real-deals",
+    "meta_description": "I checked price histories on my Black Friday orders. Most 'deals' weren't, but four picks were genuinely the lowest price all year. Here's the list.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Patrick O'Connor",
+    "image": "https://images.pexels.com/photos/6612282/pexels-photo-6612282.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "which.co.uk",
+      "ecfr.gov",
+      "camelcamelcamel.com",
+      "keepa.com",
+      "apple.com",
+      "anker.com",
+      "ninjakitchen.com",
+      "amazon.com"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
