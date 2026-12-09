@@ -881,5 +881,51 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Seven Products Worth Your Money This December, Ranked Honestly",
+    "slug": "top-7-products-december-2026-ranked",
+    "meta_description": "My ranked top 7 products worth knowing about on December 9, 2026, with a one-line verdict, who each suits, and the downsides most reviews skip.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Jamie Cole",
+    "image": "",
+    "outbound_links": [
+      "ftc.gov",
+      "ewastemonitor.info",
+      "frame.work",
+      "garmin.com",
+      "store.steampowered.com",
+      "electronics.sony.com",
+      "anker.com",
+      "ninjakitchen.com",
+      "amazon.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "category": "Top Finds",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The FTC Finally Went After Fake Reviews, But You Still Need Filters",
+    "slug": "ftc-fake-reviews-2022-what-changed",
+    "meta_description": "The FTC's October 2022 move on fake reviews is real progress, but it won't fix your cart. Here's what changed and the tools I actually use.",
+    "date": "January 04, 2022",
+    "date_iso": "2022-01-04",
+    "author": "Jamie Cole",
+    "image": "https://images.pexels.com/photos/5632403/pexels-photo-5632403.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ftc.gov",
+      "aboutamazon.com",
+      "developers.google.com",
+      "fakespot.com",
+      "reviewmeta.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
