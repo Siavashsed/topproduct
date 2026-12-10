@@ -927,5 +927,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Only Three of Five Hyped Products Earned Their Price Tag",
+    "slug": "hyped-products-worth-the-money",
+    "meta_description": "Is it worth the money? I tested five viral products on cost per use. Two earned it, two depend on you, and one I'd skip at full price.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Patrick O'Connor",
+    "image": "https://images.pexels.com/photos/7007191/pexels-photo-7007191.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ftc.gov",
+      "owalalife.com",
+      "ninjakitchen.com",
+      "apple.com",
+      "dyson.com",
+      "stanley1913.com"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
