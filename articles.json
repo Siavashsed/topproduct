@@ -967,5 +967,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "I Tested the Internet's Hottest Products So You Keep Your Money",
+    "slug": "most-hyped-products-tested-not-worth-it",
+    "meta_description": "Most hyped products aren't worth the price. Here's what I tested, what I'd buy again, and what went back in the box, with honest verdicts.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Russell Kane",
+    "image": "https://images.pexels.com/photos/6958425/pexels-photo-6958425.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nrf.com",
+      "ftc.gov",
+      "owalalife.com",
+      "ninjakitchen.com",
+      "dyson.com",
+      "stanley1913.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
