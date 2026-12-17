@@ -1036,5 +1036,53 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Ten Under-$100 Buys That Made My Pricier Gear Look Silly",
+    "slug": "ten-under-100-products-beat-pricier-gear",
+    "meta_description": "Ten products under $100 that outperform gear costing far more, from a $24 skillet to $60 headphones, with honest downsides and who each suits.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Jamie Cole",
+    "image": "https://images.pexels.com/photos/19130208/pexels-photo-19130208.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "lodgecastiron.com",
+      "victorinox.com",
+      "fsis.usda.gov",
+      "buythermopro.com",
+      "instantpot.com",
+      "cdc.gov",
+      "soundcore.com",
+      "logitech.com",
+      "roku.com",
+      "casio.com",
+      "kasasmart.com",
+      "anker.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Google's 2022 Product Reviews Updates Rewarded Reviewers Who Actually Bought the Thing",
+    "slug": "google-2022-product-reviews-updates",
+    "meta_description": "Google's 2022 product reviews updates made proof of purchase the signal that mattered. Here's what changed, who lost, and which sites earned the trust.",
+    "date": "March 07, 2022",
+    "date_iso": "2022-03-07",
+    "author": "Jamie Cole",
+    "image": "https://images.pexels.com/photos/5827325/pexels-photo-5827325.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "developers.google.com",
+      "aboutamazon.com",
+      "rtings.com",
+      "consumerreports.org",
+      "nytimes.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
