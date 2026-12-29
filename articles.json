@@ -1237,5 +1237,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "That 'Warranty Void' Sticker Is Bluffing. Read the Fine Print",
+    "slug": "warranty-fine-print-claim-approval",
+    "meta_description": "Warranty fine print decoded: what brands cover, what they can't refuse, and how to file a claim that gets approved.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Russell Kane",
+    "image": "https://images.pexels.com/photos/36812197/pexels-photo-36812197.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ftc.gov",
+      "consumer.ftc.gov"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
