@@ -1254,5 +1254,27 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Good Dupe Copies the Job, a Knockoff Copies the Logo",
+    "slug": "dupes-that-work-vs-risky-knockoffs",
+    "meta_description": "Dupes that actually work don't borrow another brand's name. How to spot a smart alternative before a risky knockoff costs you.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Patrick O'Connor",
+    "image": "https://images.pexels.com/photos/5585845/pexels-photo-5585845.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "oecd.org",
+      "ul.com",
+      "cpsc.gov",
+      "costco.com",
+      "anker.com",
+      "elfcosmetics.com"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
