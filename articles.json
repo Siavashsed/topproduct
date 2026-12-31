@@ -1276,5 +1276,50 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pharmacists Skip the Name Brand. Your Cart Should Too",
+    "slug": "store-brand-vs-name-brand-generics",
+    "meta_description": "Store brand vs. name brand: where generics are just as good, where I'd still pay more, and how to check the label in under a minute.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Gemma Lewis",
+    "image": "https://images.pexels.com/photos/15377765/pexels-photo-15377765.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "plma.com",
+      "fda.gov",
+      "nber.org",
+      "walmart.com",
+      "target.com",
+      "consumerreports.org",
+      "costco.com",
+      "ftc.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Google Just Told Review Sites to Prove They Touched It",
+    "slug": "google-april-2021-product-reviews-update",
+    "meta_description": "Google's April 2021 product reviews update rewards hands-on testing over rewritten spec sheets. Here's what it means for you as a buyer.",
+    "date": "January 18, 2021",
+    "date_iso": "2021-01-18",
+    "author": "Patrick O'Connor",
+    "image": "https://images.pexels.com/photos/10182684/pexels-photo-10182684.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "developers.google.com",
+      "pewresearch.org",
+      "gov.uk",
+      "rtings.com",
+      "consumerreports.org",
+      "reviewmeta.com"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
