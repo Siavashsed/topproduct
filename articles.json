@@ -1321,5 +1321,28 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A $350 Boot Only Pays Off If You Resole It",
+    "slug": "buy-it-for-life-repairable-products",
+    "meta_description": "Buy it for life gear can cost less over time, but only some of it. Five durable, repairable picks, with the math and the downsides.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Lucy Chen",
+    "image": "https://images.pexels.com/photos/40792356/pexels-photo-40792356.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ewastemonitor.info",
+      "ftc.gov",
+      "eur-lex.europa.eu",
+      "lodgecastiron.com",
+      "darntough.com",
+      "redwingshoes.com",
+      "speedqueen.com",
+      "frame.work"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
